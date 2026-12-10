@@ -1,0 +1,13 @@
+{
+  "mathematical_source_sha256": "5a17b3c905041dd817240b100e7b22684bcc01f216d0fb5f65d995dafad1a4fe",
+  "lean_sources": 2351,
+  "executable_tokens_preserved": true,
+  "comparator_signatures_preserved": true,
+  "configurations_preserved": true,
+  "adaptations": [
+    "Local companion package paths replace remote companion package resolution.",
+    "Challenge and Solution are relocated to comparators without changing module names.",
+    "Public evidence contains exact verdict lines excerpted from archived logs."
+  ],
+  "evidence_scope": "Historical execution on the original dependency resolution. No compilation or comparator execution on this packaged snapshot."
+}

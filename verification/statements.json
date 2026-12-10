@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "paper": "Theorem 1.3",
+      "declaration": "ISDE.ComparatorChecks.theorem1_3",
+      "signature": "theorem theorem1_3 :\n  ∀ (η : ℝ) (F : FiniteSystem η), ∃! P : MarkovSemigroup OmegaPlus,\n    IsFeller P ∧ ∃ Q : PathFamily P, IsScalingLimit F Q",
+      "signature_token_sha256": "8412fe91af62bed0e345307f3b3e11db865e62377051b8d375ac5ce6e0bae7b7",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 1.4",
+      "declaration": "ISDE.ComparatorChecks.theorem1_4",
+      "signature": "theorem theorem1_4 :\n  ∀ (η : ℝ) (F : FiniteSystem η) (P : MarkovSemigroup OmegaPlus) (Q : PathFamily P),\n    IsFeller P → IsScalingLimit F Q →\n    ∀ a : OmegaPlus, IsStrict (particles a) →\n      let ν := projectedLaw (pointLaw Q a)\n      IsISDELaw η ν ∧\n      (∀ b : OmegaPlus, particles b = particles a → gamma b ≠ gamma a →\n        projectedLaw (pointLaw Q b) ≠ ν) ∧\n      ((∀ᵐ p ∂(ν : Measure (Path WPlus)), Continuous (fun t : Time => mass (p t))) ↔ MassIsExact a) ∧\n      (MassIsExact a → HasProjectedMarkovProperty ν)",
+      "signature_token_sha256": "05e65fa209c3df0627fd7e8f108b6bd32635412d271fb6bbfc6acc4da902eb8d",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 1.7",
+      "declaration": "ISDE.ComparatorChecks.theorem1_7",
+      "signature": "theorem theorem1_7 :\n  ∀ (η : ℝ), -1 < η →\n    ∀ (F : FiniteSystem η) (P : MarkovSemigroup OmegaPlus) (Q : PathFamily P),\n      IsFeller P → IsScalingLimit F Q → ∀ M : BesselEquilibrium η,\n        (∀ κ : ProbabilityMeasure OmegaPlus,\n          Tendsto (fun t => timeLaw (pathLaw Q κ) t) atTop (𝓝 M.enhanced)) ∧\n        IsInvariant P M.enhanced ∧\n        ∀ μ : ProbabilityMeasure OmegaPlus, IsInvariant P μ → μ = M.enhanced",
+      "signature_token_sha256": "7b4d4a55d982e756db7345fee3f485708f95cdacb48b5d2024b79a03848111d5",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 1.9",
+      "declaration": "ISDE.ComparatorChecks.theorem1_9",
+      "signature": "theorem theorem1_9 :\n  ∀ (η : ℝ), -1 < η →\n    ∀ (F : FiniteSystem η) (P : MarkovSemigroup OmegaPlus) (Q : PathFamily P),\n      IsFeller P → IsScalingLimit F Q → ∀ (M : BesselEquilibrium η)\n        (m : ProbabilityMeasure OmegaPlus), particleLaw m = M.inverseBessel →\n          let ν := projectedLaw (pathLaw Q m)\n          timeLaw ν 0 = M.inverseBessel ∧ IsISDELaw η ν ∧\n            ((∀ t : Time, timeLaw ν t = M.inverseBessel) ↔ m = M.enhanced)",
+      "signature_token_sha256": "a50a1d74d75bfb5b74eb67e0fcf2d9beefd598638d4b6b5adf50ded4ad8f6bab",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 5.1",
+      "declaration": "ISDE.ComparatorChecks.theorem5_1",
+      "signature": "theorem theorem5_1 :\n  ∀ s : ℂ,\n    (∀ n t, OrbitalBeta.dixonAnderson (.finite Approximation.thetaOne) n ∘ₖ\n      (huaPickrellFiniteSemigroup s (n + 1)).kernel t =\n        (huaPickrellFiniteSemigroup s n).kernel t ∘ₖ\n          OrbitalBeta.dixonAnderson (.finite Approximation.thetaOne) n) ∧\n    ∃ P : MarkovSemigroup Omega, IsFeller P ∧\n      (∀ n t, boundaryDACorner n ∘ₖ P.kernel t =\n        (huaPickrellFiniteSemigroup s n).kernel t ∘ₖ boundaryDACorner n) ∧\n      (∀ P' : MarkovSemigroup Omega, IsFeller P' →\n        (∀ n t, boundaryDACorner n ∘ₖ P'.kernel t =\n          (huaPickrellFiniteSemigroup s n).kernel t ∘ₖ boundaryDACorner n) → P' = P) ∧\n      Nonempty (PathFamily P) ∧\n      ∀ hs : (-1 / 2 : ℝ) < s.re, ∃ μ : ProbabilityMeasure Omega,\n        (∀ n, boundaryDACorner n ∘ₘ (μ : Measure Omega) =\n          (huaPickrellSignedRow s hs n : Measure (Row (n + 1)))) ∧\n        P.IsInvariant μ ∧ (∀ ν : ProbabilityMeasure Omega, P.IsInvariant ν → ν = μ) ∧\n        ∀ ν : ProbabilityMeasure Omega, (∀ n, boundaryDACorner n ∘ₘ (ν : Measure Omega) =\n          (huaPickrellSignedRow s hs n : Measure (Row (n + 1)))) → ν = μ",
+      "signature_token_sha256": "dcf79aa2023cac02abcc7f739a813688fed75081d516a1781b82ef66063b7ca3",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 5.3",
+      "declaration": "ISDE.ComparatorChecks.theorem5_3",
+      "signature": "theorem theorem5_3 :\n  ∀ s : ℂ, ∃ Q : PathFamily (huaPickrellBoundarySemigroup s),\n    (∀ (ω : Omega) (x : ∀ n, Row (n + 1)),\n      Tendsto (fun n => embedOrbitalRow n (x n)) atTop (𝓝 ω) →\n      let ν := fun n => (pointLaw (huaPickrellFinitePathFamily s n) (x n)).map\n        (fun p => (⟨embedOrbitalRow n, continuous_embedOrbitalRow n⟩ : C(Row (n + 1), Omega)).comp p)\n      let μ := pointLaw Q ω\n      Tendsto ν atTop (𝓝 μ) ∧ ∃ c : ProbabilityMeasure ((ℕ → Path Omega) × Path Omega),\n        (∀ n, c.map (fun p => p.1 n) = ν n) ∧ c.map Prod.snd = μ ∧\n        ∀ᵐ p ∂c.toMeasure, ∀ T : Time,\n          Tendsto (fun n => sSup ((fun t => orbitalCubicDistance (p.1 n t) (p.2 t)) '' Icc 0 T))\n            atTop (𝓝 0)) ∧\n    ∀ (hs : (-1 / 2 : ℝ) < s.re) (ρ : ProbabilityMeasure Omega),\n      Tendsto (fun t => timeLaw (pathLaw Q ρ) t) atTop (𝓝 (huaPickrellBoundaryEquilibrium s hs))",
+      "signature_token_sha256": "c3204de11d303af88bc40b245d3a152dfc016778bbc6edf8e260cb24b013981e",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Existence witness",
+      "declaration": "ISDE.ComparatorChecks.finiteSystemExists",
+      "signature": "theorem finiteSystemExists :\n  ∀ η : ℝ, Nonempty (FiniteSystem η)",
+      "signature_token_sha256": "40e4f0233339060a3b1389731d384ae5d31901ba78b9b8d64604b375cc57289f",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Existence witness",
+      "declaration": "ISDE.ComparatorChecks.besselEquilibriumExists",
+      "signature": "theorem besselEquilibriumExists :\n  ∀ η : ℝ, -1 < η → Nonempty (BesselEquilibrium η)",
+      "signature_token_sha256": "e9211fcff91472d29b4c5fdc86ab3302632a81f4ca535016e63fec4f6c2ef1d1",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    }
+  ]
+}

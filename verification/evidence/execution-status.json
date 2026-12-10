@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-06",
+  "build": 0,
+  "comparator": 0,
+  "comparator_nanoda": 0,
+  "solution_build": 0,
+  "ordinary_kernel_replay": 0,
+  "axiom_queries": 0,
+  "earlier_launcher_availability_attempts": [
+    1,
+    134,
+    1
+  ],
+  "historical_evidence": true,
+  "packaged_snapshot_execution": false
+}

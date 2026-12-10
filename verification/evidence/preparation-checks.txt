@@ -1,0 +1,9 @@
+Lightweight snapshot checks, 6 December 2026
+Executable tokens preserved in 2,351 mathematical Lean source files.
+All 5,699 local Lean import references resolve to bundled sources.
+All companion dependencies resolve inside vendor/. Public revisions remain fixed.
+Eight exact comparator interfaces and eight isolated challenge placeholders checked.
+No production proof placeholders or additional axiom declarations found.
+Public-content scan and documentation file links checked.
+No compiler, comparator, proof exporter or kernel replay was run during packaging.
+The file inventory and hashes are checked by verification/check.py.

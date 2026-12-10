@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical paper when using this formalisation."
+type: software
+license: Apache-2.0
+title: "ISDE with logarithmic interaction and characteristic polynomials: Lean formalisation"
+authors:
+  - family-names: Assiotis
+  - family-names: Mirsajjadi
+preferred-citation:
+  type: article
+  title: "ISDE with logarithmic interaction and characteristic polynomials"
+  authors:
+    - family-names: Assiotis
+    - family-names: Mirsajjadi
+  year: 2024
+  url: "https://arxiv.org/abs/2408.00717v2"

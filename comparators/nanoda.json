@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ISDE.ComparatorChecks.theorem1_3",
+    "ISDE.ComparatorChecks.theorem1_4",
+    "ISDE.ComparatorChecks.theorem1_7",
+    "ISDE.ComparatorChecks.theorem1_9",
+    "ISDE.ComparatorChecks.theorem5_1",
+    "ISDE.ComparatorChecks.theorem5_3",
+    "ISDE.ComparatorChecks.finiteSystemExists",
+    "ISDE.ComparatorChecks.besselEquilibriumExists"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

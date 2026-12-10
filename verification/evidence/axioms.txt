@@ -1,0 +1,8 @@
+'ISDE.ComparatorChecks.theorem1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ISDE.ComparatorChecks.theorem1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ISDE.ComparatorChecks.theorem1_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ISDE.ComparatorChecks.theorem1_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ISDE.ComparatorChecks.theorem5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ISDE.ComparatorChecks.theorem5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ISDE.ComparatorChecks.finiteSystemExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ISDE.ComparatorChecks.besselEquilibriumExists' depends on axioms: [propext, Classical.choice, Quot.sound]

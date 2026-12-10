@@ -1,0 +1,16 @@
+import CauchyMoments.CayleyHaar
+import Mathlib.Analysis.Matrix.Spectrum
+import MatrixBougerol.BrownianCharacterizationAssembly
+
+/-! Gaussian compression identities and their axiom dependencies. -/
+
+#check @CauchyMoments.cayleyBaseMeasure_eq_haarProbability
+#print axioms CauchyMoments.cayleyBaseMeasure_eq_haarProbability
+#check @Matrix.IsHermitian.eigenvalues₀_antitone
+#print axioms Matrix.IsHermitian.eigenvalues₀_antitone
+#check @Matrix.IsHermitian.spectral_theorem
+#print axioms Matrix.IsHermitian.spectral_theorem
+#check @MatrixBougerol.BrownianCharacterizationAssembly.map_linearProjection_pi_gaussianReal
+#print axioms MatrixBougerol.BrownianCharacterizationAssembly.map_linearProjection_pi_gaussianReal
+#check @MatrixBougerol.BrownianCharacterizationAssembly.map_eq_pi_gaussianReal_of_linearProjections
+#print axioms MatrixBougerol.BrownianCharacterizationAssembly.map_eq_pi_gaussianReal_of_linearProjections

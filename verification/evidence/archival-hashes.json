@@ -1,0 +1,17 @@
+{
+  "comparator": {
+    "compressed_sha256": "71b278201931075f509bb53db7cb372390175efb3fe52d78c0128f41fb682737",
+    "raw_sha256": "0b0b956ac5ff7d18d6cef19cad9d5fbf884889f6d89459f2c9038dc2740e4a82",
+    "exit_status": 0
+  },
+  "nanoda": {
+    "compressed_sha256": "0e7d22e5965b4349573cd49c2b6a186855d75c7317080dd5e23d66bcf3cc3399",
+    "raw_sha256": "4f27ea9e7eb7cf803fb97b2b9f581b5ac4e03009cebea90a1697f1f3a2f45eeb",
+    "exit_status": 0
+  },
+  "build": {
+    "compressed_sha256": "93d652363a7550a23c209a509e30c403fdb1c9db8b9bc8d76950da60b26e635b",
+    "raw_sha256": "0bfec795dd442835719c7f3be1fb6d8a42e6bc34b4821eddb5cbba4cc56e3be2",
+    "exit_status": 0
+  }
+}
