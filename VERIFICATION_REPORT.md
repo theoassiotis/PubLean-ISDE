@@ -7,7 +7,8 @@ against fixed source inputs, local dependency resolution, import completeness,
 file hashes, exact comparator signatures, isolated challenge placeholders,
 documentation links and removal of nonmathematical development material.
 The snapshot is identified by [verification/source.json](verification/source.json).
-No build or proof-export run was performed on this packaged snapshot.
+No build or proof-export run was performed during that preparation stage.
+The subsequent packaged-source build is reported below.
 
 ## Historical verification on the corresponding mathematical sources
 
@@ -38,7 +39,48 @@ The comparator types, proofs, configurations and axiom policy are preserved.
 The module relocation keeps the names `Challenge` and `Solution`.
 Companion package resolution now uses bundled relative paths, with the
 same public versions and mathematical content. These source checks establish
-the relation to the historical evidence. They do not establish a clean build
-of the packaged dependency arrangement.
+the relation to the historical evidence. Those source checks alone did not
+establish a clean build of the packaged dependency arrangement. The later build
+below checks that arrangement.
 [Source binding](verification/evidence/source-binding.json) ·
 [Mathematical coverage](CORRESPONDENCE.md)
+
+## Packaged-source build, 10 December 2026
+
+An isolated Linux checkout of release commit
+`e7762830f1414d2966a9f577d3e19b3557693280` compiled with the unchanged Lean and
+public dependency revisions recorded above and in
+[verification/source.json](verification/source.json).
+The checkout began without ISDE or bundled-companion build outputs. Only pinned,
+revision-checked public dependency source and artifact caches were supplied.
+The Lean search path contained only this checkout and the pinned toolchain.
+Compilation used two CPU cores and `LEAN_NUM_THREADS=2`. The initial cache
+attempt and default build together took 54 minutes 32 seconds
+(12:42:29–13:37:01 UTC).
+
+| Check | Result | Evidence |
+|---|---|---|
+| `lake build` (default ISDE target) | Exit 0 | [Build verdict](verification/evidence/packaged-clean-build.txt) |
+| `lake build Solution` | Exit 0 | [Solution verdict](verification/evidence/packaged-solution-build.txt) |
+| `lake env lean --trust=0 verification/Check.lean` | Exit 0; eight transitive axiom reports | [Axiom output](verification/evidence/packaged-compiled-check.txt) |
+
+The axiom reports contain only `propext`, `Classical.choice` and `Quot.sound`.
+The ordinary build covers its selected modules and their imported dependencies;
+it does not compile every unimported auxiliary source file. No Comparator,
+Nanoda, standalone proof export or independent kernel replay was run in this
+execution. Their earlier results remain historical.
+
+The initial `lake exe cache get` attempt exited 1 because the default user-cache
+directory was unwritable. This did not prevent compilation with the copied
+public caches. The outcome of the task-local cache retry and all build commands
+is recorded in [the execution record](verification/evidence/packaged-build.json).
+The retry occurred after the successful build and compiled checks; it encountered
+repeated HTTP 403 download failures and was stopped with exit 143.
+That record includes timestamps, dependency revisions, original log hashes,
+excerpt hashes and the excerpt/redaction policy. Raw logs remain outside the
+source distribution. Historical evidence files are unchanged.
+
+The lightweight inventory, dependency-path, import, signature, challenge-hole,
+documentation-link and compiled axiom-output validation also passed using
+`python3 verification/check.py --axiom-log <compiled-axiom-log>`.
+No Lean source, toolchain, Lake configuration or dependency revision changed.

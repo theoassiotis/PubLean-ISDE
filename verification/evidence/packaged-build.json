@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-10",
+  "release_source_commit": "e7762830f1414d2966a9f577d3e19b3557693280",
+  "mathematical_source_sha256": "5a17b3c905041dd817240b100e7b22684bcc01f216d0fb5f65d995dafad1a4fe",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "compiler_version_output": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "public_dependencies": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "4a174c490d8707121c4a9290800489f105d85e07"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+    }
+  ],
+  "local_packages": [
+    {
+      "name": "lean-inverse-Wishart",
+      "path": "vendor/lean-inverse-Wishart"
+    },
+    {
+      "name": "orbitalBetaRandomEntireCompat",
+      "path": "vendor/lean-orbital-beta/compat/random-entire"
+    },
+    {
+      "name": "huaPickrellDiffusions",
+      "path": "vendor/huaPickrellDiffusions"
+    },
+    {
+      "name": "leanInterlacingDiffusions",
+      "path": "vendor/leanInterlacingDiffusions"
+    },
+    {
+      "name": "lean-orbital-beta",
+      "path": "vendor/lean-orbital-beta"
+    },
+    {
+      "name": "matrixBougerol",
+      "path": "vendor/matrixBougerol"
+    },
+    {
+      "name": "laguerrePilot",
+      "path": "vendor/laguerrePilot"
+    },
+    {
+      "name": "cauchyMoments",
+      "path": "vendor/cauchyMoments"
+    }
+  ],
+  "platform": "Linux",
+  "cpu_affinity_count": 2,
+  "LEAN_NUM_THREADS": 2,
+  "build_and_initial_cache_attempt_started_utc": "2026-12-10T12:42:29Z",
+  "default_build_finished_utc": "2026-12-10T13:37:01Z",
+  "scope": "Fresh isolated release checkout: ordinary ISDE default target, Solution target, and verification/Check.lean. Public dependency source/artifact caches were revision-checked; no ISDE or bundled companion artifacts were inherited.",
+  "commands": [
+    "lake exe cache get",
+    "lake build",
+    "lake build Solution",
+    "lake env lean --trust=0 verification/Check.lean",
+    "MATHLIB_CACHE_DIR=<writable-task-local-cache> lake exe cache get"
+  ],
+  "source_checks": {
+    "uploaded_payload_byte_identical_to_reviewed_archive": true,
+    "payload_files": 2430,
+    "public_package_revisions_and_tracked_sources_unchanged": true,
+    "lean_search_path_contains_only_release_checkout_and_pinned_toolchain": true
+  },
+  "logs": {
+    "clean-build": {
+      "command_exit_status": 0,
+      "raw_sha256": "6ef2c9dd9071c239c2d7d1ce66e662d4206b60460c0f452d20b8910e3971bff8",
+      "public_excerpt": "packaged-clean-build.txt",
+      "public_excerpt_sha256": "a0539a7362ad8823dfa6afb14073d88815400c2d1121dad0ec7a537692e1294d",
+      "excerpt_policy": "Exact success verdict lines",
+      "redaction": "Absolute workspace, toolchain and user-cache paths replaced by descriptive tokens where present; terminal formatting codes removed; no mathematical output altered."
+    },
+    "solution-build": {
+      "command_exit_status": 0,
+      "raw_sha256": "ebc5fca297be822d9d7a09ce3b9ee033481487c206f7b40a50a2424e4d808f33",
+      "public_excerpt": "packaged-solution-build.txt",
+      "public_excerpt_sha256": "06a19d630915013208503485ce318ebe4456ac0b824991f3df3b060613ada67f",
+      "excerpt_policy": "Exact success verdict lines",
+      "redaction": "Absolute workspace, toolchain and user-cache paths replaced by descriptive tokens where present; terminal formatting codes removed; no mathematical output altered."
+    },
+    "compiled-check": {
+      "command_exit_status": 0,
+      "raw_sha256": "25c7492e90822743c38cb0f27ac6b876be545ff0757f5b1f003e7109f4e2c11d",
+      "public_excerpt": "packaged-compiled-check.txt",
+      "public_excerpt_sha256": "25c7492e90822743c38cb0f27ac6b876be545ff0757f5b1f003e7109f4e2c11d",
+      "excerpt_policy": "Complete axiom-query output",
+      "redaction": "Absolute workspace, toolchain and user-cache paths replaced by descriptive tokens where present; terminal formatting codes removed; no mathematical output altered."
+    },
+    "public-cache-setup": {
+      "command_exit_status": 1,
+      "raw_sha256": "576a70368ea41ab631e2664f7de99f811ae15424e6287bae2c8ba69eadcf2589",
+      "public_excerpt": "packaged-public-cache-setup.txt",
+      "public_excerpt_sha256": "9862d6367a3ec5c02f88bd17b0dd6681c6e47a1882488e077d2747f4dba4553f",
+      "excerpt_policy": "Final eight diagnostic lines",
+      "redaction": "Absolute workspace, toolchain and user-cache paths replaced by descriptive tokens where present; terminal formatting codes removed; no mathematical output altered."
+    },
+    "public-cache-retry": {
+      "command_exit_status": 143,
+      "raw_sha256": "2aac207ab54fdc7b343d2f260bff128a5115869721e7de5ac218b5366c84236b",
+      "public_excerpt": "packaged-public-cache-retry.txt",
+      "public_excerpt_sha256": "8e20fc8fc7c39c3956d58f92c0223a8a37ba12fa8624e036c9125b3b96e7f9c3",
+      "excerpt_policy": "Final eight diagnostic lines",
+      "redaction": "Absolute workspace, toolchain and user-cache paths replaced by descriptive tokens where present; terminal formatting codes removed; no mathematical output altered."
+    }
+  },
+  "not_run": [
+    "Comparator",
+    "Nanoda",
+    "standalone proof export",
+    "independent kernel replay",
+    "GitHub Actions"
+  ],
+  "historical_evidence": "Earlier comparator and independent-kernel results remain historical; this execution does not rerun them.",
+  "cache_setup": "The initial cache command failed because its default directory was unwritable (exit 1). The isolated build used copied revision-matched public caches. After the successful build and compiled checks, the task-local retry encountered repeated HTTP 403 download failures and was terminated (exit 143); it is not a successful cache retrieval.",
+  "compiled_checks_completion_recorded_utc": "2026-12-10T13:37:19Z",
+  "initial_cache_attempt_and_default_build_elapsed_seconds": 3272,
+  "lightweight_validation": {
+    "command": "python3 verification/check.py --axiom-log <compiled-axiom-log>",
+    "exit_status": 0,
+    "scope": "Payload hashes, preserved Lean source contracts, local package graph and imports, eight comparator signatures, challenge-only proof holes, documentation links, and compiled transitive axiom policy."
+  },
+  "cache_retry_started_utc": "2026-12-10T13:37:31Z",
+  "cache_retry_stopped_utc": "2026-12-10T13:39:39Z"
+}

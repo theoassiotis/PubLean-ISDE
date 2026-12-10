@@ -1,0 +1,8 @@
+✔ [38/41] Built Cache.Upload:c.o (147ms)
+✔ [39/41] Built Cache.Main (814ms)
+✔ [40/41] Built Cache.Main:c.o (812ms)
+✔ [41/41] Built cache:exe (2.8s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+uncaught exception: read-only file system (error code: 30)
+  file: <default-user-cache>/mathlib

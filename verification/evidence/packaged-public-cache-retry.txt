@@ -1,0 +1,8 @@
+<task-local-public-cache>/cbb9769b0cccd5db.ltar.20664.part: Transfer failed (error code: 0) (curl exit code: 56): CONNECT tunnel failed, response 403 [bytes=0 http_version=0 time_total=0.167151]
+<task-local-public-cache>/ee308d6bb042695c.ltar.20664.part: Transfer failed (error code: 0) (curl exit code: 56): CONNECT tunnel failed, response 403 [bytes=0 http_version=0 time_total=0.167412]
+<task-local-public-cache>/f583647f974c663e.ltar.20664.part: Transfer failed (error code: 0) (curl exit code: 56): CONNECT tunnel failed, response 403 [bytes=0 http_version=0 time_total=0.168502]
+<task-local-public-cache>/410cc36256594a6a.ltar.20664.part: Transfer failed (error code: 0) (curl exit code: 56): CONNECT tunnel failed, response 403 [bytes=0 http_version=0 time_total=0.168775]
+<task-local-public-cache>/cc95238e2097c6fc.ltar.20664.part: Transfer failed (error code: 0) (curl exit code: 56): CONNECT tunnel failed, response 403 [bytes=0 http_version=0 time_total=0.168535]
+<task-local-public-cache>/0df80cfbfcfe3455.ltar.20664.part: Transfer failed (error code: 0) (curl exit code: 56): CONNECT tunnel failed, response 403 [bytes=0 http_version=0 time_total=0.168923]
+<task-local-public-cache>/3ce38f62da4ff19a.ltar.20664.part: Transfer failed (error code: 0) (curl exit code: 56): CONNECT tunnel failed, respon
+Downloaded: 0 file(s) [attempted 5352/9031 = 59%], 5352 download failed
