@@ -77,7 +77,11 @@ in `comparators/Solution.lean` supply proofs. The configurations are
 `comparators/comparator.json` and `comparators/nanoda.json`.
 The comparator alone can be run with `bash scripts/verify-comparator.sh`.
 [VERIFICATION.md](VERIFICATION.md) describes the checks and their requirements.
-[VERIFICATION_REPORT.md](VERIFICATION_REPORT.md) records completed historical and source preparation checks.
+An isolated Cloud checkout passed the default library build, the `Solution`
+build, and all eight exact-type/axiom checks on 10 December 2026. The project and
+required companion sources compiled freshly using pinned public dependency
+caches. The [verification report](VERIFICATION_REPORT.md) records these results
+and the preserved historical Comparator and kernel evidence.
 
 ## Licence
 
